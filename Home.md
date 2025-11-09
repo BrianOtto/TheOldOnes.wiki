@@ -9,7 +9,7 @@
 
 A design guide to the world and lore.
 
-**WARNING - There are spoilers here!**
+**WARNING - There are spoilers in here!**
 
 ### [Development](Development)
 
