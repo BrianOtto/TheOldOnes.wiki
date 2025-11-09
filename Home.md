@@ -1,14 +1,13 @@
 ### [Getting Started](Play)
 
 * What is The Old Ones?
-* Requirements
+* System Requirements
+* Community & Help
 * How to Play
-* Community
-* Help
 
-### [The Old Ones](The Old Ones)
+### [The Old Ones](TheOldOnes)
 
-A design guide to the world of The Old Ones.
+A design guide to the world and lore.
 
 **WARNING - There are spoilers here!**
 
