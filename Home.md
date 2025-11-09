@@ -5,7 +5,7 @@
 * Community & Help
 * How to Play
 
-### [The Old Ones](TheOldOnes)
+### [The Old Ones](The-Old-Ones)
 
 A design guide to the world and lore.
 
