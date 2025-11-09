@@ -10,15 +10,18 @@ Description
 
 **[Key Features](Features)**
 
+**[Objectives](Objectives)**
+
+**[The End Game](Ending)**
+
+Lore
+--------
+
 **[Story / Backstory](Story)**
 * [Backstory](Backstory)
 * [Story & Arcs](Story)
 * [Characters](Characters)
 * [Areas](Areas)
-
-**[Objectives](Objectives)**
-
-**[The End Game](Ending)**
 
 Controls
 --------
@@ -31,7 +34,8 @@ Controls
 * Quests
 * Help
 
-**[Controls](Controls)**
+**[Input Devices](Input-Devices)**
+* Game Controllers
 * Keyboard
 * Mouse
 
